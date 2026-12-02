@@ -28,7 +28,7 @@
     "lit-element": "^2.2.1"
   },
   "devDependencies": {
-    "@open-wc/testing": "^2.0.0",
+    "@open-wc/testing": "^2.5.33",
     "polymer-cli": "^1.9.11",
     "@open-wc/testing-karma": "^4.0.9",
     "webpack-merge": "^4.1.5",
